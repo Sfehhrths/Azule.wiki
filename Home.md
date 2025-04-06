@@ -17,7 +17,7 @@ Working on Ubuntu 20.04
 
 ### 1. Clone Azule to your home directory
 ```
-git clone https://github.com/Al4ise/Azule ~/Azule
+git clone https://github.com/Sfehhrths/Azule ~/Azule
 ```
 
 ### 2. Add azule as a global command (optional)
@@ -34,11 +34,11 @@ sudo ln -sf ~/Azule/azule /usr/local/bin/azule
 https://apt.alfhaily.me/
 https://repo.packix.com/
 https://level3tjg.me/repo/
-https://cydia.akemi.ai/
+https://lukezgd.github.io/repo/
 ```
 
 ### 2. Download and Install the Azule package
-You can get the [latest release here](https://github.com/Al4ise/Azule/releases/latest).
+You can get the [latest release here](https://github.com/Sfehhrths/Azule/releases/latest).
 
 Note: Initial installation may fail because not all the dependencies are met (usually on Procursus-based jailbreaks). Please install the dependencies manually before continuing.
 
